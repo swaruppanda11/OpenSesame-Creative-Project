@@ -15,7 +15,6 @@ Everything is in `index.html`: plain HTML, CSS and JavaScript, with no build ste
 - **School search:** uses edit distance, so misspelled names still match.
 - **Guitar:** generates the string sounds in the browser with the Web Audio API.
 
-I built it with Claude, which wrote the code from my direction and feedback.
 
 ## Run it locally
 
